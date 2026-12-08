@@ -1,0 +1,51 @@
+{
+  "checked_on": "2026-12-04",
+  "sources": {
+    "Customs duty": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&Taric=9506919000&GeoArea=CN",
+    "VAT exemption (franchise en base)": "https://entreprendre.service-public.gouv.fr/vosdroits/F21746",
+    "Amazon commission and plans": "https://sell.amazon.fr/tarifs",
+    "FBA fulfilment and storage": "https://m.media-amazon.com/images/G/02/sell/images/261014-FBA-Rate-Card-FR.pdf",
+    "Social contributions": "https://bpifrance-creation.fr/boiteaoutils/travailleurs-independants-cotisations-a-verser-debut-dactivite-regime-normal"
+  },
+
+  "vat": 0.20,
+  "social_contributions": 0.124,
+
+  "commission": 0.15,
+  "commission_minimum": 0.30,
+  "individual_plan_per_sale": 0.99,
+  "professional_plan_per_month": 39.00,
+
+  "storage_per_m3_jan_sep": 27.54,
+  "storage_per_m3_oct_dec": 52.20,
+
+  "fba_fuel_surcharge": 0.02,
+  "fba_low_price_limit": 20.00,
+  "fba_tiers": [
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 20,    "standard": 2.75, "low_price": 2.24},
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 40,    "standard": 2.76, "low_price": 2.26},
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 60,    "standard": 2.78, "low_price": 2.27},
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 80,    "standard": 3.30, "low_price": 2.79},
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 100,   "standard": 3.32, "low_price": 2.81},
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 210,   "standard": 3.33, "low_price": 2.81},
+    {"size": "Envelope",        "max_cm": [33, 23, 2.5], "max_g": 460,   "standard": 3.77, "low_price": 3.31},
+    {"size": "Large envelope",  "max_cm": [33, 23, 4],   "max_g": 960,   "standard": 4.39, "low_price": 3.96},
+    {"size": "Extra-large envelope", "max_cm": [33, 23, 6], "max_g": 960, "standard": 4.72, "low_price": 4.31},
+    {"size": "Small parcel",    "max_cm": [35, 25, 12],  "max_g": 150,   "standard": 4.56, "low_price": 4.31},
+    {"size": "Small parcel",    "max_cm": [35, 25, 12],  "max_g": 400,   "standard": 5.07, "low_price": 4.71},
+    {"size": "Small parcel",    "max_cm": [35, 25, 12],  "max_g": 900,   "standard": 5.79},
+    {"size": "Small parcel",    "max_cm": [35, 25, 12],  "max_g": 1400,  "standard": 5.87},
+    {"size": "Small parcel",    "max_cm": [35, 25, 12],  "max_g": 1900,  "standard": 6.10},
+    {"size": "Small parcel",    "max_cm": [35, 25, 12],  "max_g": 3900,  "standard": 7.80},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 150,   "standard": 4.58},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 400,   "standard": 5.22},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 900,   "standard": 6.01},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 1400,  "standard": 6.41},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 1900,  "standard": 6.44},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 2900,  "standard": 7.08},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 3900,  "standard": 7.81},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 5900,  "standard": 8.22},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 8900,  "standard": 8.84},
+    {"size": "Standard parcel", "max_cm": [45, 34, 26],  "max_g": 11900, "standard": 9.38}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "product": {
+    "weight_g": 200,
+    "length_cm": 15,
+    "width_cm": 12,
+    "height_cm": 4,
+    "duty_rate": 0.027,
+    "price": 15.00
+  },
+  "test": {
+    "channel": "FBM",
+    "quantity": 100,
+    "unit_price_usd": 2.70,
+    "freight_to_eu": 150,
+    "delivery_in_eu": 0,
+    "clearance": 20,
+    "compliance": 150,
+    "professional_plan": false,
+    "monthly_sales": 30,
+    "ads_per_sale": 0,
+    "return_rate": 0.05,
+    "packaging": 0.30,
+    "postage": 4.50
+  },
+  "scale": {
+    "channel": "FBA",
+    "quantity": 1000,
+    "unit_price_usd": 2.00,
+    "freight_to_eu": 350,
+    "delivery_in_eu": 250,
+    "clearance": 120,
+    "compliance": 150,
+    "professional_plan": true,
+    "monthly_sales": 200,
+    "ads_per_sale": 1.50,
+    "return_rate": 0.05,
+    "packaging": 0.20,
+    "postage": 4.50
+  }
+}
