@@ -279,7 +279,7 @@ with st.container(horizontal=True, horizontal_alignment="right"):
 
 st.title("Landed Cost Calculator")
 st.write("What a product bought in China really costs once it is sold on Amazon.fr. "
-         "I don't charge VAT thanks to the French micro-entrepreneur status")
+         "I don't charge VAT thanks to the French micro-entrepreneur status.")
 if source == "example":
     st.info("Example: resistance bands. The supplier, freight and postage prices are made up. Replace them with your own quotes in the side panel.")
 
